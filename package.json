@@ -22,7 +22,7 @@
     "data:research:check": "node scripts/data/check-research.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "fflate": "0.8.3",
     "playwright": "1.64.1",
     "posthog-js": "1.438.12"
